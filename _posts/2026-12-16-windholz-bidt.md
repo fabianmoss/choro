@@ -9,3 +9,5 @@ Graduate Center for Postdocs of the [Bavarian Institute for Digital Transformati
 He was awarded funds to conduct a 4-year research project on
 "Generative AI and traditional music making:
 the impact of automatic chord generation on the popular music practice of Brazilian choro".
+
+[Read more...](https://www.bidt.digital/person/mauro-orsini-windholz/)
